@@ -559,16 +559,15 @@ Contributions, issues, and feature requests are welcome! Feel free to:
 
 ## 📬 Contact
 
-**Muhammad Faizan** — DevelopersHub AI/ML Intern
+**Muhammad Qasim** — DevelopersHub AI/ML Intern
 
-[![GitHub](https://img.shields.io/badge/GitHub-Immuhammadfaizan-181717?style=flat-square&logo=github)](https://github.com/Immuhammadfaizan)
 
----
+
 
 <div align="center">
 
 **⭐ If you found this repository helpful, please consider giving it a star! ⭐**
 
-*Built with ❤️ during the DevelopersHub AI & ML Internship*
+*Built with Professionalism and Keeping in Mind all the standards during the DevelopersHub AI & ML Internship*
 
 </div>
